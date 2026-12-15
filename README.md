@@ -11,8 +11,6 @@
 
 B.S. in Naval Architecture & Ocean Engineering, Double Major in Electrical & Computer Engineering, Seoul National University (Mar 2023 – present; resuming studies in March 2027)
 
-📫 qonehan@snu.ac.kr
-
 ---
 
 ### Experience
