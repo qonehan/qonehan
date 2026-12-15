@@ -1,10 +1,12 @@
-<sub>**한국어** · [English](README.en.md)</sub>
+<p align="center"><b>한국어</b> | <a href="https://github.com/qonehan/qonehan/blob/main/README.en.md">English</a></p>
 
 ## 한규원 · Kyuwon Han
 
 서울대학교 조선해양공학과 · 전기정보공학부 복수전공 (2023.03 ~ , 2027년 3월 복학 예정)
 
 📫 qonehan@snu.ac.kr
+
+<sub>Kyuwon Han studies Naval Architecture and Electrical & Computer Engineering at Seoul National University. <a href="https://github.com/qonehan/qonehan/blob/main/README.en.md">Read in English →</a></sub>
 
 ---
 

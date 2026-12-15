@@ -1,4 +1,4 @@
-<sub>[한국어](README.md) · **English**</sub>
+<p align="center"><a href="https://github.com/qonehan">한국어</a> | <b>English</b></p>
 
 ## Kyuwon Han
 
