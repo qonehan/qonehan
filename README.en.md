@@ -25,6 +25,7 @@ Team **[9saenghwalgwan](https://github.com/9saenghwalgwan)** (2 members)
 
 | Date | Competition | Project | Result |
 | :-- | :-- | :-- | :-- |
+| Dec 2026 | Seoul Night Economy Hackathon 2026 (Seoul Metropolitan Government) | [Golmok Jeomdeung](https://github.com/9saenghwalgwan/dopamine-Seoul-24-hackathon-9saenghwalgwan) · gets alley restaurants near the ballpark to stay open after night games ([demo](https://golmok-jeomdeung.vercel.app/app/)) | Finalist |
 | Dec 2026 | Seoul Tourism Prompt-thon 2026 (Seoul Tourism Organization) | [Kkachibal](https://github.com/9saenghwalgwan/seoul-tourism-prompt-thon-9saenghwalgwan) · agent that checks Seoul tourism information against official sources | **Excellence Award** |
 | Nov 2026 | Future Commerce Challenge 2026 | [ALGOSA](https://github.com/9saenghwalgwan/future-commerce-challenge) · AI shopping agent concept | Participant |
 | Nov 2026 | Jeju Environment Hackathon 2026 (Seoul National University) | [Jeju Green Bus](https://github.com/9saenghwalgwan/jeju-greenbus) · bus navigation for Chinese tourists | **Grand Prize** |

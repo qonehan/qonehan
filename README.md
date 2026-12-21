@@ -27,6 +27,7 @@
 
 | 기간 | 대회 | 프로젝트 | 결과 |
 | :-- | :-- | :-- | :-- |
+| 2026.12 | 2026 서울 야간경제 활성화 해커톤 (서울특별시) | [골목점등](https://github.com/9saenghwalgwan/dopamine-Seoul-24-hackathon-9saenghwalgwan) · 야구 경기 날 밤 골목 식당 연장영업 서비스 ([체험](https://golmok-jeomdeung.vercel.app/app/)) | 본선 진출 |
 | 2026.12 | 2026 서울관광 프롬프톤 (서울관광재단) | [까치발](https://github.com/9saenghwalgwan/seoul-tourism-prompt-thon-9saenghwalgwan) · 서울관광 정보 검수 에이전트 | **우수상** |
 | 2026.11 | Future Commerce Challenge 2026 | [ALGOSA](https://github.com/9saenghwalgwan/future-commerce-challenge) · AI 쇼핑 에이전트 아이디어 | 참가 |
 | 2026.11 | 2026 제주 환경 해커톤 (서울대) | [제주 그린버스](https://github.com/9saenghwalgwan/jeju-greenbus) · 중국인 관광객용 버스 길찾기 | **최우수상** |
