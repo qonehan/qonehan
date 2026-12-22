@@ -12,8 +12,8 @@ B.S. in Naval Architecture & Ocean Engineering, Double Major in Electrical & Com
 
 **Premier Partners** · Intern (venture capital) — Nov 2026 – Dec 2026
 - Technical due diligence on an AI inference-infrastructure startup (MangoBoost): technology, market and competitor analysis
-- Designed and ran LLM inference benchmark experiments → [mango_inference_test](https://github.com/qonehan/mango_inference_test)
-- Built a 24/7 environment where staff share an AI agent (Claude), and a repository that captures work practices as skills shared with everyone; presented a usage guide at a staff meeting
+- Designed and ran LLM inference benchmark experiments (`mango_inference_test`, private repository)
+- Built a 24/7 environment where staff share an AI agent (Claude), and a repository that captures work practices as skills shared with everyone
 
 **Republic of Korea Air Force** · Weather Observer (Sergeant) — Feb 2025 – Nov 2026
 - Automated the hourly, round-the-clock weather report with a Chrome extension (HTML/JavaScript)
